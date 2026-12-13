@@ -1,0 +1,25 @@
+{
+  "apps": [
+    {
+      "id": 1,
+      "name": "آموزش ترموکس پیشرفته",
+      "description": "نکات کاربردی و مفاهیم مهم ترموکس گردآوری شده تا بتوانی قدم‌به‌قدم با محیط ترمینال اندروید آشنا شوی و مهارت‌های خود را افزایش دهی.",
+      "image": "https://myket.ir/app-icon/8035f618-7f6b-45c8-b461-9a5da84a3e9c.png",
+      "url": "https://myket.ir/app/com.termux.abbastech"
+    },
+    {
+      "id": 2,
+      "name": "پزشک گوشی | تست و عیب یابی",
+      "description": "برنامه پزشک گوشی یک ابزار همه‌فن‌حریف و تخصصی برای بررسی، تست و پایش سلامت کامل گوشی اندرویدی شماست.",
+      "image": "https://myket.ir/app-icon/35851461-12c3-4837-9b48-2e700305c240.png",
+      "https://myket.ir/app/com.abbas.drmobilehttps://myket.ir/app/your.security"
+    },
+    {
+      "id": 3,
+      "name": "‏اسکنر حافظه",
+      "description": "‏🔍 اسکن قدرتمند حافظه گوشی برای شناسایی و مدیریت دقیق فضای اشغال‌شده 📱",
+      "image": "https://myket.ir/app-icon/0b28c668-5354-4c8f-a784-fb2bc3774c22.png",
+      "url": "https://myket.ir/app/com.abbas.memoryscanner"
+    }
+  ]
+}
